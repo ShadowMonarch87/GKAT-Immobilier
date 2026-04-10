@@ -1,0 +1,1 @@
+from apps.shared_api import DocumentListCreateView, DocumentDetailView
